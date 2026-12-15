@@ -75,3 +75,4 @@ Projects that referenced the 32-bit VST2 will report a missing plugin on load. I
 Reason Studios and Friktion are trademarks of Reason Studios AB. This page documents Windows builds and is not affiliated with or endorsed by Reason Studios AB. Plugin formats, patch compatibility, and installer contents are subject to change between releases.
 
 <!-- m:39fdfaf926 -->
+
